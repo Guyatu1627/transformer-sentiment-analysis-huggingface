@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+results/
+.cache/
+.ipynb_checkpoints/
+confusion_matrix.png
